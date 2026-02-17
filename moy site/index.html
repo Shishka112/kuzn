@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кузнец Сергей - Художественная ковка</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f5f0; /* Цвет старого дерева/фона */
+        }
+
+        /* Шапка */
+        header {
+            background-color: #2c2c2c; /* Тёмный, под металл */
+            color: #e6d5b8; /* Цвет старой бронзы */
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 5px solid #b87c4b; /* Цвет меди/огня */
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 400;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #d4b28c;
+        }
+
+        /* Навигация */
+        nav {
+            background-color: #3e3e3e;
+            padding: 0.8rem;
+            text-align: center;
+            border-bottom: 1px solid #b87c4b;
+        }
+
+        nav a {
+            color: #f0e0c0;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffaa33; /* Огненный */
+        }
+
+        /* Главный контейнер */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        /* Заголовок секции */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #2c2c2c;
+            border-bottom: 2px dashed #b87c4b;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Стиль для главной фотографии */
+        .hero-image {
+            width: 100%;
+            max-height: 600px;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border: 3px solid #b87c4b;
+            margin-bottom: 2rem;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover; /* Чтобы картинка красиво заполнила контейнер */
+        }
+
+        /* Текст приветствия */
+        .welcome-text {
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin: 3rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #b87c4b;
+        }
+
+        .welcome-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #2c2c2c;
+        }
+
+        .welcome-text p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Подвал */
+        footer {
+            background-color: #2c2c2c;
+            color: #e6d5b8;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            border-top: 5px solid #b87c4b;
+        }
+
+        footer p {
+            margin: 0.3rem 0;
+        }
+
+        /* Кнопка (на будущее) */
+        .btn {
+            display: inline-block;
+            background-color: #b87c4b;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #9a5f34;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Кузнец Сергей</h1>
+        <p>Ручная работа. Холодное оружие. Интерьерная ковка.</p>
+    </header>
+
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#">Работы</a>
+        <a href="#">Заказать</a>
+        <a href="#">Контакты</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- ВСТАВЛЯЕМ ФОТО ИЗ ПАПКИ images / image1 -->
+        <div class="hero-image">
+            <img src="images/image1.jpg" alt="Работа кузнеца Сергея">
+        </div>
+
+        <div class="welcome-text">
+            <h2>Добро пожаловать в кузницу</h2>
+            <p>Здесь рождается металл, обретая форму и душу. 
+            Я, Сергей, занимаюсь художественной ковкой уже более 15 лет. 
+            Каждое изделие создаю вручную, вкладывая частицу огня и мастерства.
+            Представленная на главной фотографии работа — лишь малая часть того, 
+            что я могу для вас сделать.</p>
+            <a href="#" class="btn">Смотреть работы</a>
+        </div>
+
+        <!-- Можно добавить еще несколько блоков для красоты -->
+        <div style="display: flex; gap: 20px; justify-content: center; margin-top: 30px; text-align: center;">
+            <div style="flex:1; background: #eee; padding: 20px; border-radius: 8px;">
+                <h3>⚒️ Ковка</h3>
+                <p>Ворота, решетки, заборы, лестницы.</p>
+            </div>
+            <div style="flex:1; background: #eee; padding: 20px; border-radius: 8px;">
+                <h3>🗡️ Оружие</h3>
+                <p>Ножи, мечи, топоры. Сувенирное и боевое.</p>
+            </div>
+            <div style="flex:1; background: #eee; padding: 20px; border-radius: 8px;">
+                <h3>🔥 Интерьер</h3>
+                <p>Светильники, подсвечники, мебель.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Кузнец Сергей © 2025 | Все права защищены</p>
+        <p>Телефон: +7 (123) 456-78-90 | Email: sergey@kuznica.ru</p>
+        <p>г. Город, ул. Кузнечная, 1</p>
+    </footer>
+
+</body>
+</html>
